@@ -1,6 +1,6 @@
 ---
 name: project-mcp
-description: Build a local stdio MCP server that gives coding agents ground truth about a project's own API surface: introspect the live registry, validate hypothetical calls without executing them, and regenerate client code as a dry run. Use when agents guess at a schema, call a procedure with the wrong arguments, or hand-edit generated types, and when someone asks for a project MCP, a local MCP server, or agent tooling that reads their code.
+description: Build a local stdio MCP server that gives coding agents ground truth about a project's own API surface. It introspects the live registry, validates hypothetical calls without executing them, and regenerates client code as a dry run. Use when agents guess at a schema, call a procedure with the wrong arguments, or hand-edit generated types, and when someone asks for a project MCP, a local MCP server, or agent tooling that reads their code.
 license: MIT
 compatibility: Requires a runtime that can import the project (Python 3.11+, Node 20+, or any language with an MCP SDK), a registry or schema source, and no network access at runtime.
 ---
